@@ -1,0 +1,35 @@
+{
+  "timestamp": "20251126_1433",
+  "feature_sets": {
+    "pruned": {
+      "name": "Pruning (Top 800)",
+      "n_features": 800,
+      "scaler_file": "pruned_scaler_20251126_1433.pkl",
+      "has_pca": false,
+      "has_feature_names": true
+    },
+    "no_maccs": {
+      "name": "Drop MACCS",
+      "n_features": 2087,
+      "scaler_file": "no_maccs_scaler_20251126_1433.pkl",
+      "has_pca": false,
+      "has_feature_names": true
+    },
+    "pca": {
+      "name": "PCA (600 components)",
+      "n_features": 600,
+      "scaler_file": "pca_scaler_20251126_1433.pkl",
+      "has_pca": true,
+      "has_feature_names": false,
+      "explained_variance": 0.9998850383288844
+    }
+  },
+  "files": [
+    "pruned_scaler_20251126_1433.pkl",
+    "pruned_features_20251126_1433.pkl",
+    "no_maccs_scaler_20251126_1433.pkl",
+    "no_maccs_features_20251126_1433.pkl",
+    "pca_scaler_20251126_1433.pkl",
+    "pca_pca_20251126_1433.pkl"
+  ]
+}

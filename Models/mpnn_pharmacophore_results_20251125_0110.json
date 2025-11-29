@@ -1,0 +1,33 @@
+{
+  "timestamp": "20251125_0110",
+  "dataset": "mouse_taar1_with_pharmacophore",
+  "n_compounds": 9565,
+  "n_graphs": 9565,
+  "node_features": 27,
+  "edge_features": 5,
+  "pharmacophore_features": 9,
+  "model_architecture": {
+    "type": "MPNN with NNConv",
+    "hidden_dim": 128,
+    "n_layers": 3,
+    "pooling": "mean + add",
+    "dropout": 0.3
+  },
+  "results": {
+    "model": "MPNN + Pharmacophore",
+    "train_r2": 0.6603783965110779,
+    "train_rmse": 0.633288522335512,
+    "train_mae": 0.48836734890937805,
+    "val_r2": 0.37720787525177,
+    "val_rmse": 0.6868642989098227,
+    "val_mae": 0.5240703225135803,
+    "test_r2": -0.20714008808135986,
+    "test_rmse": 0.7770334899366853,
+    "test_mae": 0.6154146790504456,
+    "training_time": 233.77768278121948
+  },
+  "baseline_comparison": {
+    "baseline_r2": 0.57,
+    "improvement_percent": -136.34036633006315
+  }
+}

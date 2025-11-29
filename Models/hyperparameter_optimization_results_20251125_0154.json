@@ -1,0 +1,50 @@
+{
+  "timestamp": "20251125_0154",
+  "dataset": "mouse_taar1_with_pharmacophore",
+  "n_compounds": 9565,
+  "n_features": 2254,
+  "svr": {
+    "model": "SVR (Optimized)",
+    "best_params": {
+      "C": 1,
+      "epsilon": 0.2,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    "cv_r2": 0.33863116160328033,
+    "train_r2": 0.9054792306932888,
+    "train_rmse": 0.3340931621404617,
+    "train_mae": 0.2248800408429317,
+    "val_r2": 0.5390347746128457,
+    "val_rmse": 0.5909265157416849,
+    "val_mae": 0.47423494727536064,
+    "test_r2": 0.359660220478612,
+    "test_rmse": 0.5659344803548395,
+    "test_mae": 0.45905683623356736,
+    "training_time": 1556.261176109314
+  },
+  "xgboost": {
+    "model": "XGBoost (Optimized)",
+    "best_params": {
+      "subsample": 0.8,
+      "n_estimators": 1000,
+      "min_child_weight": 3,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "gamma": 0.1,
+      "colsample_bytree": 1.0
+    },
+    "cv_r2": 0.28928377211894685,
+    "train_r2": 0.9500458624687019,
+    "train_rmse": 0.24287884882796276,
+    "train_mae": 0.1410565814283549,
+    "val_r2": 0.3747205551929338,
+    "val_rmse": 0.6882345517013186,
+    "val_mae": 0.5688965890672473,
+    "test_r2": 0.2914159238051802,
+    "test_rmse": 0.5953284094365758,
+    "test_mae": 0.4940632168360597,
+    "training_time": 177.67956686019897
+  },
+  "best_model": "SVR (Optimized)"
+}

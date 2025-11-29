@@ -1,0 +1,9 @@
+{
+  "original_r2": -0.09402804768824688,
+  "randomized_mean": -0.04674748477577463,
+  "randomized_std": 0.008119935295256507,
+  "ratio": -2.0114033544105,
+  "n_features": 800,
+  "n_samples": 9565,
+  "status": "INCONCLUSIVE"
+}
