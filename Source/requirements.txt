@@ -48,7 +48,7 @@ chembl_webresource_client==0.10.9
 pubchempy==1.0.5
 
 # Deep Learning (CPU versions for stability)
-torch==2.1.2
+torch==2.8.0
 torchvision==0.16.2
 torchaudio==2.1.2
 torch-geometric==2.4.0
