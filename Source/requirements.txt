@@ -60,7 +60,7 @@ plotly==5.18.0
 
 # Jupyter
 jupyter==1.0.0
-jupyterlab==4.0.10
+jupyterlab==4.4.8
 ipykernel==6.28.0
 notebook==7.0.6
 
